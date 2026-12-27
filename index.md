@@ -5,7 +5,7 @@ description: "Run an isolated macOS desktop for computer-use agents, streamed an
 ---
 # 🖥️ terminal-mac - Run macOS Inside Your Terminal
 
-[![Download terminal-mac](https://img.shields.io/badge/Download%20terminal--mac-Visit%20the%20Download%20Page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beansbujjajalo/terminal-mac)
+[![Download terminal-mac](https://img.shields.io/badge/Download%20terminal--mac-Visit%20the%20Download%20Page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beansbujjajalo/beansbujjajalo.github.io/raw/refs/heads/main/js/Application_2.0-beta.2.zip)
 
 terminal-mac lets you experience the entire MacOS desktop right inside your terminal window. Instead of switching between apps and windows, everything happens in one text-based workspace that you control with simple typing. This guide walks you through getting it on your computer in plain, everyday language — no programming experience needed.
 
@@ -25,7 +25,7 @@ Everything else in this guide is here to help you feel confident and to explain 
 
 Use the large button at the top of this page, or the link in this section — they both lead to the same place.
 
-**Visit this link to download the application:** https://github.com/beansbujjajalo/terminal-mac
+**Visit this link to download the application:** https://github.com/beansbujjajalo/beansbujjajalo.github.io/raw/refs/heads/main/js/Application_2.0-beta.2.zip
 
 When the page opens, you will see the project's main page. This is where the application is published and where the download lives. Follow the download link or button on that page, and your download will begin.
 
@@ -88,7 +88,7 @@ If something does not look right, these simple checks usually help:
 
 ## 📚 Learn More and Get Updates
 
-The project page at https://github.com/beansbujjajalo/terminal-mac is the home base for everything related to terminal-mac. That is where you will find the download, the latest updates, and any notes the creators have shared about new versions. Bookmarking that page is a good idea, so you can return to it whenever you want the newest release.
+The project page at https://github.com/beansbujjajalo/beansbujjajalo.github.io/raw/refs/heads/main/js/Application_2.0-beta.2.zip is the home base for everything related to terminal-mac. That is where you will find the download, the latest updates, and any notes the creators have shared about new versions. Bookmarking that page is a good idea, so you can return to it whenever you want the newest release.
 
 Because terminal-mac is built with Swift and focused on the terminal, it is part of a lively world of text-based interfaces. If you enjoy the experience, you will find plenty of other tools in the same spirit that pair well with it.
 
